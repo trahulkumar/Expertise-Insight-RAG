@@ -1,0 +1,16 @@
+faiss-cpu>=1.8.0
+sentence-transformers
+langchain
+langchain-community
+langchain-huggingface
+PyPDF2
+pypdf
+python-docx
+docx2txt
+pyyaml
+python-dotenv
+langchain-text-splitters
+numpy>=2.1.0
+hf_xet
+crewai
+pytest

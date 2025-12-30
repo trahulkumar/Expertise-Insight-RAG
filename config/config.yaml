@@ -1,0 +1,33 @@
+﻿vector_db:
+  persist_directory: "data/vector_db"
+  collection_name: "personal_knowledge_base"
+  embedding_model: "sentence-transformers/all-mpnet-base-v2"
+  chunk_size: 500
+  chunk_overlap: 100
+personal_docs:
+  directory: "data/personal_docs"
+keyword_extraction:
+  top_k: 10
+  similarity_threshold: 0.75
+  focus_sections:
+    - "skills"
+    - "expertise"
+    - "research_interests"
+    - "publications"
+    - "technical_background"
+    - "experience"
+    - "projects"
+document_types:
+  - "cv"
+  - "resume"
+  - "publication"
+  - "research_paper"
+  - "white_paper"
+  - "technical_report"
+search_parameters:
+  keyword_combination: "AND"
+  max_keywords_per_query: 5
+  include_synonyms: false
+logging:
+  level: "INFO"
+  log_file: "../logs/rag.log"
